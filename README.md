@@ -1,171 +1,85 @@
+<p align="center"><img src="./profile-banner.svg" width="100%" alt="Vaishnavi Yadav — AI/ML, Data Science and Software Development" /></p>
 
-<!-- PROFILE BANNER -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0077B5&height=220&section=header&text=Vaishnavi%20Yadav&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=AI%20%7C%20Data%20Science%20%7C%20Software%20Development&descSize=17&descAlignY=58" width="100%"/>
-</p>
+<p align="center"><a href="https://www.linkedin.com/in/vaishnaviyadav07/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp; <a href="#selected-work"><strong>Selected work</strong></a> &nbsp;·&nbsp; <a href="#technical-toolkit"><strong>Technical toolkit</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Vaishnavi-Yadav07?tab=repositories"><strong>All repositories</strong></a></p>
 
-<h2 align="center">Building Intelligent Solutions with Data & Technology</h2>
+## About me
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=AI+%26+Machine+Learning+Enthusiast;Data+Science+%26+Analytics;Software+Development;Turning+Ideas+into+Real-World+Solutions" />
-</p>
+I'm a **B.Tech Computer Science & Engineering (Data Science)** student at UPES with hands-on experience in applied machine learning, data analytics and backend development. As an AI/ML project intern in the IBM internship program, I worked on image embeddings and similarity-based product retrieval in a collaborative engineering team.
 
----
+I enjoy designing solutions that translate data and ML concepts into usable applications. I'm open to early-career AI/ML, data science, analytics and software engineering opportunities.
 
-## About Me
+## Selected work
 
-- B.Tech in Computer Science and Engineering (Data Science) at UPES.
-- Former IBM Project Intern, working on AI-powered visual product search.
-- Passionate about Artificial Intelligence, Machine Learning, Data Analytics and Software Development.
-- Experienced in building end-to-end data-driven applications.
-- Continuously strengthening my problem-solving and software engineering skills.
-- Open to opportunities in AI/ML, Data Science and Software Development.
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Vaishnavi-Yadav07/IntelliShop-Visual-Product-Search">IntelliShop</a></h3>
+<p><strong>Computer vision · Internship case study</strong></p>
+<p>Image-to-image search for fashion products using ResNet50 feature extraction and cosine similarity.</p>
+<p><strong>6,000</strong> catalog images · <strong>2,048-D</strong> embeddings · <strong>Top 8</strong> matches</p>
+<p><code>Python</code> <code>ResNet50</code> <code>FastAPI</code> <code>React</code></p>
+<p><a href="https://github.com/Vaishnavi-Yadav07/IntelliShop-Visual-Product-Search">Read the technical case study →</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Vaishnavi-Yadav07/ArthSaarthi-AI-Intelligent-Financial-Planning-Advisory-Platform">ArthSaarthi AI</a></h3>
+<p><strong>Generative AI · FinTech prototype</strong></p>
+<p>Financial planning and scenario analysis with a Python computation engine, Monte Carlo simulations and a context-aware local LLM.</p>
+<p>Portfolio analysis · Goal feasibility · Explainable insights</p>
+<p><code>Python</code> <code>FastAPI</code> <code>NumPy</code> <code>Llama 3</code></p>
+<p><a href="https://github.com/Vaishnavi-Yadav07/ArthSaarthi-AI-Intelligent-Financial-Planning-Advisory-Platform">Explore the source and documentation →</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Vaishnavi-Yadav07/CL-NLP_LSTM">NLP &amp; LSTM</a></h3>
+<p><strong>Deep learning · Academic exploration</strong></p>
+<p>Coursework exploring natural language processing and sequential neural network concepts.</p>
+<p><code>NLP</code> <code>LSTM</code> <code>Deep Learning</code></p>
+<p><a href="https://github.com/Vaishnavi-Yadav07/CL-NLP_LSTM">View coursework →</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Vaishnavi-Yadav07/Data-visualisation-and-interpretation">Data Visualization</a></h3>
+<p><strong>Analytics · Academic portfolio</strong></p>
+<p>Practice notebooks, datasets and visual analysis exploring how data can be transformed into understandable insights.</p>
+<p><code>Python</code> <code>EDA</code> <code>Visualization</code></p>
+<p><a href="https://github.com/Vaishnavi-Yadav07/Data-visualisation-and-interpretation">Browse notebooks →</a></p>
+</td>
+</tr>
+</table>
 
----
+**Problem solving:** [Data Structures & Algorithms in Java](https://github.com/Vaishnavi-Yadav07/DSA) — arrays, strings, hashing and other coding interview practice.
 
-## Technical Skills
+## Technical toolkit
 
-### Programming Languages
+<p align="center"><img src="https://skillicons.dev/icons?i=java,python,js,ts,react,fastapi,pytorch,tensorflow,sklearn,mysql,sqlite,git&perline=6" alt="Java, Python, JavaScript, TypeScript, React, FastAPI, PyTorch, TensorFlow, scikit-learn, MySQL, SQLite, Git" /></p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,mysql,js,ts" />
-</p>
+| Area | Skills |
+| --- | --- |
+| **Programming** | Java · Python · SQL · JavaScript · TypeScript |
+| **AI & machine learning** | Computer vision · CNNs · ResNet50 · NLP · LSTM · scikit-learn · TensorFlow · PyTorch |
+| **Data science** | Pandas · NumPy · EDA · Feature engineering · Model evaluation · Monte Carlo simulation |
+| **Engineering** | FastAPI · REST APIs · React · SQLite · MySQL · SQLAlchemy · Git |
+| **Analytics & BI** | Power BI · Tableau · Excel · Matplotlib · Seaborn |
+| **Generative AI** | Llama 3 · Ollama · Prompt engineering |
 
-### Artificial Intelligence & Data Science
+## Experience & learning
 
-<p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" />
-</p>
+| Experience | Focus |
+| --- | --- |
+| **IBM internship program** | AI/ML project intern — visual search and retrieval |
+| **Aspire Hub** | Web development intern — debugging and documentation |
+| **Deloitte Forage** | Data analytics virtual experience — cleaning, dashboards and insights |
+| **Pyare Foundation** | Sustainability internship — initiative coordination |
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge)
+**Certifications:** Cisco Python Essentials 2 · Data Analytics Essentials · Introduction to Modern AI · Apply AI: Analyze Customer Reviews · Deloitte Data Analytics Virtual Experience
 
-### Web Development & Databases
+## Beyond the code
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,fastapi,mysql,sqlite,mongodb" />
-</p>
-
-### Data Analytics & Visualization
-
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-
-### Tools & Platforms
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm" />
-</p>
-
----
-
-## Featured Projects
-
-### IntelliShop — Visual Product Search System
-
-An AI-powered visual search engine for e-commerce platforms that retrieves visually similar fashion products from an image catalog.
-
-- Processed a catalog of 6,000 product images.
-- Generated 2,048-dimensional embeddings using pretrained ResNet50.
-- Implemented cosine similarity to retrieve the top 8 visually similar products.
-- Integrated FastAPI with a React and TypeScript frontend.
-
-**Tech Stack:** Python, ResNet50, FastAPI, React, TypeScript, SQLite, Computer Vision.
-
-### ArthSaarthi AI — Intelligent Financial Planning
-
-An AI-powered financial planning platform designed to support portfolio analysis, risk assessment and financial goal planning.
-
-- Implemented Monte Carlo simulations for financial forecasting.
-- Integrated Llama 3 for AI-generated financial insights.
-- Developed REST APIs and interactive financial planning features.
-
-**Tech Stack:** Python, FastAPI, React, Pandas, NumPy, Llama 3.
-
-### Data Visualization & Interpretation
-
-A comprehensive analysis of Tata EV sales, battery performance and end-of-life battery management using interactive dashboards.
-
-**Tech Stack:** Power BI, Data Analytics, Data Visualization.
-
-### Data Structures & Algorithms
-
-A collection of Java-based solutions covering arrays, strings, hashing, linked lists, stacks, binary search, recursion and dynamic programming.
-
-**Tech Stack:** Java, DSA, Problem Solving.
-
-<p align="center">
-  <a href="https://github.com/Vaishnavi-Yadav07?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+- National-level Taekwondo silver medalist.
+- Techstars Startup Competition — 3rd rank.
+- Smart India Hackathon internal round — shortlisted among approximately 45 of 330 teams.
+- Six-year professional course in Bharatanatyam.
 
 ---
 
-## Experience
-
-| Organization | Role |
-|---|---|
-| IBM Internship Program | AI/ML Project Intern |
-| Aspire Hub | Web Development Intern |
-| Deloitte Forage | Data Analytics Virtual Experience |
-| Pyare Foundation | Sustainability Intern |
-
----
-
-## Achievements
-
-- National-level Taekwondo Silver Medalist.
-- Secured 3rd rank in the Techstars Startup Competition.
-- Shortlisted among approximately 45 teams out of 330 teams in the Smart India Hackathon internal round.
-- Completed a six-year professional course in Bharatanatyam.
-
----
-
-## Certifications
-
-- Deloitte Data Analytics Virtual Experience Program — Forage
-- Cisco Python Essentials 2
-- Data Analytics Essentials
-- Introduction to Modern AI
-- Apply AI: Analyze Customer Reviews
-
----
-
-## GitHub Analytics
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Vaishnavi-Yadav07&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vaishnavi-Yadav07&layout=compact&theme=github_dark&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Vaishnavi-Yadav07&theme=github-dark-blue&hide_border=true" width="65%"/>
-</p>
-
-### Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Vaishnavi-Yadav07&theme=github-compact&hide_border=true" width="100%"/>
-</p>
-
----
-
-## Let's Connect
-
-<p align="center">
-  <a href="https://github.com/Vaishnavi-Yadav07">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
-<p align="center">
-  <i>Always curious. Always learning. Always building.</i>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0077B5&height=100&section=footer" width="100%"/>
-</p>
+<p align="center"><strong>Let's connect.</strong> <a href="https://www.linkedin.com/in/vaishnaviyadav07/">Find me on LinkedIn</a> · <a href="https://github.com/Vaishnavi-Yadav07?tab=repositories">Explore my repositories</a></p>
