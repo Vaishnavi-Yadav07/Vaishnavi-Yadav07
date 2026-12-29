@@ -1,85 +1,66 @@
-<p align="center"><img src="./profile-banner.svg" width="100%" alt="Vaishnavi Yadav — AI/ML, Data Science and Software Development" /></p>
+<p align="center"><img src="./profile-banner.svg" width="100%" alt="Vaishnavi Yadav — AI / ML · Data Science · Software Engineering" /></p>
 
-<p align="center"><a href="https://www.linkedin.com/in/vaishnaviyadav07/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp; <a href="#selected-work"><strong>Selected work</strong></a> &nbsp;·&nbsp; <a href="#technical-toolkit"><strong>Technical toolkit</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Vaishnavi-Yadav07?tab=repositories"><strong>All repositories</strong></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/vaishnaviyadav07/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp; <a href="#selected-work"><strong>Selected work</strong></a> &nbsp;·&nbsp; <a href="#technical-toolkit"><strong>Technical toolkit</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Vaishnavi-Yadav07?tab=repositories"><strong>Repositories</strong></a></p>
 
-## About me
+## Building intelligent systems with real-world purpose
 
-I'm a **B.Tech Computer Science & Engineering (Data Science)** student at UPES with hands-on experience in applied machine learning, data analytics and backend development. As an AI/ML project intern in the IBM internship program, I worked on image embeddings and similarity-based product retrieval in a collaborative engineering team.
+B.Tech CSE (Data Science) at UPES · AI/ML project internship through IBM · Web development internship at Aspire Hub.
 
-I enjoy designing solutions that translate data and ML concepts into usable applications. I'm open to early-career AI/ML, data science, analytics and software engineering opportunities.
+I work at the intersection of machine learning, computer vision, analytics and software engineering. I enjoy turning data into practical systems, understanding how models work, and making engineering decisions visible through clear documentation.
 
 ## Selected work
 
 <table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Vaishnavi-Yadav07/IntelliShop-Visual-Product-Search">IntelliShop</a></h3>
-<p><strong>Computer vision · Internship case study</strong></p>
-<p>Image-to-image search for fashion products using ResNet50 feature extraction and cosine similarity.</p>
-<p><strong>6,000</strong> catalog images · <strong>2,048-D</strong> embeddings · <strong>Top 8</strong> matches</p>
-<p><code>Python</code> <code>ResNet50</code> <code>FastAPI</code> <code>React</code></p>
-<p><a href="https://github.com/Vaishnavi-Yadav07/IntelliShop-Visual-Product-Search">Read the technical case study →</a></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Vaishnavi-Yadav07/ArthSaarthi-AI-Intelligent-Financial-Planning-Advisory-Platform">ArthSaarthi AI</a></h3>
-<p><strong>Generative AI · FinTech prototype</strong></p>
-<p>Financial planning and scenario analysis with a Python computation engine, Monte Carlo simulations and a context-aware local LLM.</p>
-<p>Portfolio analysis · Goal feasibility · Explainable insights</p>
-<p><code>Python</code> <code>FastAPI</code> <code>NumPy</code> <code>Llama 3</code></p>
-<p><a href="https://github.com/Vaishnavi-Yadav07/ArthSaarthi-AI-Intelligent-Financial-Planning-Advisory-Platform">Explore the source and documentation →</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Vaishnavi-Yadav07/CL-NLP_LSTM">NLP &amp; LSTM</a></h3>
-<p><strong>Deep learning · Academic exploration</strong></p>
-<p>An academic assignment and conceptual overview of LSTM networks for language and sequence modeling.</p>
-<p><code>NLP</code> <code>LSTM</code> <code>Deep Learning</code></p>
-<p><a href="https://github.com/Vaishnavi-Yadav07/CL-NLP_LSTM">Read the assignment →</a></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Vaishnavi-Yadav07/Data-visualisation-and-interpretation">Data Visualization</a></h3>
-<p><strong>Analytics · Academic portfolio</strong></p>
-<p>Academic case study of Tata EV sales, battery performance and lifecycle management using Power BI.</p>
-<p><code>Power BI</code> <code>EDA</code> <code>Visualization</code></p>
-<p><a href="https://github.com/Vaishnavi-Yadav07/Data-visualisation-and-interpretation">Read the case study →</a></p>
-</td>
-</tr>
+<tr><td width="26%" valign="top"><h3>01 · ResearchLens AI</h3><p><code>RAG</code> <code>NLP</code></p></td><td valign="top"><strong>Research document intelligence</strong><p>A research workspace for document ingestion, semantic retrieval, source-linked answers and knowledge graphs.</p><p><a href="https://github.com/Vaishnavi-Yadav07/ResearchLensAI"><strong>Explore repository →</strong></a> · Fork of <a href="https://github.com/manasviisonii/ResearchLensAI">Manasvi Soni's project</a></p></td></tr>
+<tr><td valign="top"><h3>02 · IntelliShop</h3><p><code>Computer vision</code> <code>API</code></p></td><td valign="top"><strong>Visual product search system · IBM internship case study</strong><p>Image-to-image retrieval for a 6,000-image fashion catalog using pretrained ResNet50 and cosine similarity. The system generates 2,048-dimensional embeddings and retrieves the top eight products.</p><p><a href="https://github.com/Vaishnavi-Yadav07/IntelliShop-Visual-Product-Search"><strong>Explore technical case study →</strong></a></p></td></tr>
+<tr><td valign="top"><h3>03 · ArthSaarthi AI</h3><p><code>FinTech</code> <code>GenAI</code></p></td><td valign="top"><strong>Intelligent financial planning and advisory prototype</strong><p>Scenario analysis, portfolio allocation, goal planning and LLM-assisted insights using a Python finance engine.</p><p><a href="https://github.com/Vaishnavi-Yadav07/ArthSaarthi-AI-Intelligent-Financial-Planning-Advisory-Platform"><strong>My existing project repository →</strong></a> · <a href="https://github.com/Vaishnavi-Yadav07/ARTHSAARTHI-AI-">Full-stack upstream fork</a></p></td></tr>
 </table>
 
-**Problem solving:** [Data Structures & Algorithms in Java](https://github.com/Vaishnavi-Yadav07/DSA) — a linked solution index covering arrays, strings, hashing, two pointers and intervals.
+<details><summary><strong>Explore more projects</strong></summary>
+
+| Project | Focus |
+| --- | --- |
+| [Sentinel X](https://github.com/Vaishnavi-Yadav07/SENTINEL-X) | Video-based computer vision anomaly analysis (attributed fork) |
+| [NLP & LSTM](https://github.com/Vaishnavi-Yadav07/CL-NLP_LSTM) | Deep learning coursework and sequence modeling |
+| [Tata EV Data Visualization](https://github.com/Vaishnavi-Yadav07/Data-visualisation-and-interpretation) | Power BI analysis of EV sales and battery lifecycle |
+| [Data Structures & Algorithms](https://github.com/Vaishnavi-Yadav07/DSA) | Java solutions indexed by problem-solving patterns |
+
+</details>
+
+## Inside the build: Visual search
+
+The IntelliShop case study illustrates a full retrieval pipeline, from offline image indexing to an interactive search experience.
+
+```mermaid
+flowchart LR
+ A[Catalog images] --> B[Image preprocessing]
+ B --> C[ResNet50 embeddings]
+ C --> D[Vector index]
+ Q[Query image] --> E[Feature extraction]
+ E --> F[Cosine similarity]
+ D --> F
+ F --> G[Top 8 results]
+ G --> H[Search interface]
+```
 
 ## Technical toolkit
 
-<p align="center"><img src="https://skillicons.dev/icons?i=java,python,js,ts,react,fastapi,pytorch,tensorflow,sklearn,mysql,sqlite,git&perline=6" alt="Java, Python, JavaScript, TypeScript, React, FastAPI, PyTorch, TensorFlow, scikit-learn, MySQL, SQLite, Git" /></p>
-
-| Area | Skills |
+| Area | Tools & concepts |
 | --- | --- |
-| **Programming** | Java · Python · SQL · JavaScript · TypeScript |
-| **AI & machine learning** | Computer vision · CNNs · ResNet50 · NLP · LSTM · scikit-learn · TensorFlow · PyTorch |
-| **Data science** | Pandas · NumPy · EDA · Feature engineering · Model evaluation · Monte Carlo simulation |
-| **Engineering** | FastAPI · REST APIs · React · SQLite · MySQL · SQLAlchemy · Git |
-| **Analytics & BI** | Power BI · Tableau · Excel · Matplotlib · Seaborn |
-| **Generative AI** | Llama 3 · Ollama · Prompt engineering |
+| Programming | Java · Python · SQL |
+| Machine learning | scikit-learn · Feature engineering · Classification · Regression · Model evaluation |
+| Deep learning & vision | ResNet50 · CNNs · Image embeddings · Similarity search · LSTM |
+| Generative AI | Llama 3 · Ollama · Prompt engineering |
+| Data & analytics | Pandas · NumPy · Matplotlib · Seaborn · Power BI · Tableau |
+| Application development | FastAPI · REST APIs · React · TypeScript |
+| Databases & tools | SQLite · SQLAlchemy · MySQL · Git · GitHub |
 
-## Experience & learning
+## Experience & beyond the keyboard
 
-| Experience | Focus |
-| --- | --- |
-| **IBM internship program** | AI/ML project intern — visual search and retrieval |
-| **Aspire Hub** | Web development intern — debugging and documentation |
-| **Deloitte Forage** | Data analytics virtual experience — cleaning, dashboards and insights |
-| **Pyare Foundation** | Sustainability internship — initiative coordination |
+- **IBM project internship:** AI/ML engineering in a collaborative visual product search project.
+- **Aspire Hub:** Web development internship focused on debugging and documentation.
+- **Deloitte Data Analytics virtual experience:** Data cleaning, visualization and communicating insights.
+- **Smart India Hackathon:** Shortlisted in the internal round with Team Algorangers.
+- National-level Taekwondo silver medalist · Trained in Bharatanatyam.
 
-**Certifications:** Cisco Python Essentials 2 · Data Analytics Essentials · Introduction to Modern AI · Apply AI: Analyze Customer Reviews · Deloitte Data Analytics Virtual Experience
-
-## Beyond the code
-
-- National-level Taekwondo silver medalist.
-- Techstars Startup Competition — 3rd rank.
-- Smart India Hackathon internal round — shortlisted among approximately 45 of 330 teams.
-- Six-year professional course in Bharatanatyam.
-
----
-
-<p align="center"><strong>Let's connect.</strong> <a href="https://www.linkedin.com/in/vaishnaviyadav07/">Find me on LinkedIn</a> · <a href="https://github.com/Vaishnavi-Yadav07?tab=repositories">Explore my repositories</a></p>
+<p align="center"><strong>Build thoughtfully. Learn deeply. Document clearly.</strong></p>
