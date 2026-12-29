@@ -33,21 +33,21 @@ I enjoy designing solutions that translate data and ML concepts into usable appl
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Vaishnavi-Yadav07/CL-NLP_LSTM">NLP &amp; LSTM</a></h3>
 <p><strong>Deep learning · Academic exploration</strong></p>
-<p>Coursework exploring natural language processing and sequential neural network concepts.</p>
+<p>An academic assignment and conceptual overview of LSTM networks for language and sequence modeling.</p>
 <p><code>NLP</code> <code>LSTM</code> <code>Deep Learning</code></p>
-<p><a href="https://github.com/Vaishnavi-Yadav07/CL-NLP_LSTM">View coursework →</a></p>
+<p><a href="https://github.com/Vaishnavi-Yadav07/CL-NLP_LSTM">Read the assignment →</a></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Vaishnavi-Yadav07/Data-visualisation-and-interpretation">Data Visualization</a></h3>
 <p><strong>Analytics · Academic portfolio</strong></p>
-<p>Practice notebooks, datasets and visual analysis exploring how data can be transformed into understandable insights.</p>
-<p><code>Python</code> <code>EDA</code> <code>Visualization</code></p>
-<p><a href="https://github.com/Vaishnavi-Yadav07/Data-visualisation-and-interpretation">Browse notebooks →</a></p>
+<p>Academic case study of Tata EV sales, battery performance and lifecycle management using Power BI.</p>
+<p><code>Power BI</code> <code>EDA</code> <code>Visualization</code></p>
+<p><a href="https://github.com/Vaishnavi-Yadav07/Data-visualisation-and-interpretation">Read the case study →</a></p>
 </td>
 </tr>
 </table>
 
-**Problem solving:** [Data Structures & Algorithms in Java](https://github.com/Vaishnavi-Yadav07/DSA) — arrays, strings, hashing and other coding interview practice.
+**Problem solving:** [Data Structures & Algorithms in Java](https://github.com/Vaishnavi-Yadav07/DSA) — a linked solution index covering arrays, strings, hashing, two pointers and intervals.
 
 ## Technical toolkit
 
