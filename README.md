@@ -13,14 +13,14 @@ I work at the intersection of machine learning, computer vision, analytics and s
 <table>
 <tr><td width="26%" valign="top"><h3>01 · ResearchLens AI</h3><p><code>RAG</code> <code>NLP</code></p></td><td valign="top"><strong>Research document intelligence</strong><p>A research workspace for document ingestion, semantic retrieval, source-linked answers and knowledge graphs.</p><p><a href="https://github.com/Vaishnavi-Yadav07/ResearchLensAI"><strong>Explore repository →</strong></a> · Fork of <a href="https://github.com/manasviisonii/ResearchLensAI">Manasvi Soni's project</a></p></td></tr>
 <tr><td valign="top"><h3>02 · IntelliShop</h3><p><code>Computer vision</code> <code>API</code></p></td><td valign="top"><strong>Visual product search system · IBM internship case study</strong><p>Image-to-image retrieval for a 6,000-image fashion catalog using pretrained ResNet50 and cosine similarity. The system generates 2,048-dimensional embeddings and retrieves the top eight products.</p><p><a href="https://github.com/Vaishnavi-Yadav07/IntelliShop-Visual-Product-Search"><strong>Explore technical case study →</strong></a></p></td></tr>
-<tr><td valign="top"><h3>03 · ArthSaarthi AI</h3><p><code>FinTech</code> <code>GenAI</code></p></td><td valign="top"><strong>Intelligent financial planning and advisory prototype</strong><p>Scenario analysis, portfolio allocation, goal planning and LLM-assisted insights using a Python finance engine.</p><p><a href="https://github.com/Vaishnavi-Yadav07/ArthSaarthi-AI-Intelligent-Financial-Planning-Advisory-Platform"><strong>My existing project repository →</strong></a> · <a href="https://github.com/Vaishnavi-Yadav07/ARTHSAARTHI-AI-">Full-stack upstream fork</a></p></td></tr>
+<tr><td valign="top"><h3>03 · Sentinel X</h3><p><code>Computer vision</code> <code>Python</code></p></td><td valign="top"><strong>Video-based anomaly analysis</strong><p>A computer vision project exploring anomaly analysis in video streams.</p><p><a href="https://github.com/Vaishnavi-Yadav07/SENTINEL-X"><strong>Explore repository →</strong></a> · Fork of <a href="https://github.com/manasviisonii/SENTINEL-X">Manasvi Soni's project</a></p></td></tr>
 </table>
 
 <details><summary><strong>Explore more projects</strong></summary>
 
 | Project | Focus |
 | --- | --- |
-| [Sentinel X](https://github.com/Vaishnavi-Yadav07/SENTINEL-X) | Video-based computer vision anomaly analysis (attributed fork) |
+| [ArthSaarthi AI](https://github.com/Vaishnavi-Yadav07/ArthSaarthi-AI-Intelligent-Financial-Planning-Advisory-Platform) · [Full-stack upstream fork](https://github.com/Vaishnavi-Yadav07/ARTHSAARTHI-AI-) | Financial planning, portfolio analysis and LLM-assisted insights |
 | [NLP & LSTM](https://github.com/Vaishnavi-Yadav07/CL-NLP_LSTM) | Deep learning coursework and sequence modeling |
 | [Tata EV Data Visualization](https://github.com/Vaishnavi-Yadav07/Data-visualisation-and-interpretation) | Power BI analysis of EV sales and battery lifecycle |
 | [Data Structures & Algorithms](https://github.com/Vaishnavi-Yadav07/DSA) | Java solutions indexed by problem-solving patterns |
