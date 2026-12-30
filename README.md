@@ -1,6 +1,6 @@
 <p align="center"><img src="./blue-observatory.svg" width="100%" alt="Vaishnavi Yadav | AI, machine learning and data science at UPES" /></p>
 
-<p align="center"><a href="https://www.linkedin.com/in/vaishnaviyadav07/">LinkedIn</a> · <a href="#selected-work">Selected work</a> · <a href="#technical-stack">Technical stack</a> · <a href="https://github.com/Vaishnavi-Yadav07?tab=repositories">Repositories</a></p>
+<p align="center"><a href="https://www.linkedin.com/in/vaishnaviyadav07/">LinkedIn</a> · <a href="#selected-work">Selected work</a> · <a href="#technical-stack">Technical Stack</a> · <a href="https://github.com/Vaishnavi-Yadav07?tab=repositories">Repositories</a></p>
 
 I study Computer Science with a Data Science specialization at UPES. My projects focus on three retrieval problems: finding the passage behind an answer, the moment in a video that needs review, and the catalog item that looks most like a query image.
 
@@ -11,6 +11,18 @@ I study Computer Science with a Data Science specialization at UPES. My projects
 <td width="33%" valign="top"><a href="https://github.com/Vaishnavi-Yadav07/SENTINEL-X"><img src="./blue-sentinel.svg" alt="Sentinel X" width="100%"></a><p>Review candidate events in prerecorded footage using timestamps and annotated frames. Built as a computer vision team project.</p><a href="https://github.com/Vaishnavi-Yadav07/SENTINEL-X">Explore Sentinel X →</a></td>
 <td width="33%" valign="top"><a href="https://github.com/Vaishnavi-Yadav07/IntelliShop-Visual-Product-Search"><img src="./blue-visual.svg" alt="Visual Product Search System" width="100%"></a><p>Find the eight closest fashion items in a 6,000-image catalog. My IBM project internship work focused on embeddings and similarity matching.</p><a href="https://github.com/Vaishnavi-Yadav07/IntelliShop-Visual-Product-Search">Explore visual search →</a></td>
 </tr></table>
+
+## Technical Stack
+
+| Domain | Technologies & expertise |
+| --- | --- |
+| **Generative AI & NLP** | RAG · Sentence-BERT · FAISS · Ollama · Qwen · Llama 3 · Prompt engineering · Semantic search |
+| **Machine Learning** | scikit-learn · Classification · Regression · Feature engineering · Model evaluation |
+| **Deep Learning & Computer Vision** | ResNet50 · CNNs · LSTMs · YOLOv8 · OpenCV · Image embeddings · Object tracking |
+| **Data Analytics & Visualization** | Pandas · NumPy · Matplotlib · Seaborn · Power BI · Tableau · EDA |
+| **Programming** | Python · Java · SQL |
+| **Application Development** | FastAPI · REST APIs · Streamlit · React · TypeScript |
+| **Databases & Developer Tools** | SQLite · MySQL · SQLAlchemy · Git · GitHub |
 
 ## Inside the build
 
@@ -31,16 +43,6 @@ Catalog images are encoded in advance as 2,048-dimensional ResNet50 vectors. At 
 
 [Read the visual search case study →](https://github.com/Vaishnavi-Yadav07/IntelliShop-Visual-Product-Search)
 </details>
-
-## Technical stack
-
-| Area | Tools and techniques |
-| --- | --- |
-| Retrieval and language models | Sentence-BERT · FAISS · Ollama · Qwen · RAG · semantic search |
-| Computer vision | ResNet50 · YOLOv8 · OpenCV · image embeddings · tracking |
-| Machine learning and analytics | scikit-learn · NumPy · Pandas · Power BI · Tableau |
-| Applications and data | FastAPI · Streamlit · React · TypeScript · SQLite · SQLAlchemy |
-| Programming | Python · Java · SQL · Git |
 
 ## Experience
 
