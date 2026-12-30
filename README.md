@@ -1,66 +1,58 @@
-<p align="center"><img src="./profile-banner.svg" width="100%" alt="Vaishnavi Yadav — AI / ML · Data Science · Software Engineering" /></p>
+<p align="center"><img src="./blue-observatory.svg" width="100%" alt="Vaishnavi Yadav | AI, machine learning and data science at UPES" /></p>
 
-<p align="center"><a href="https://www.linkedin.com/in/vaishnaviyadav07/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp; <a href="#selected-work"><strong>Selected work</strong></a> &nbsp;·&nbsp; <a href="#technical-toolkit"><strong>Technical toolkit</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Vaishnavi-Yadav07?tab=repositories"><strong>Repositories</strong></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/vaishnaviyadav07/">LinkedIn</a> · <a href="#selected-work">Selected work</a> · <a href="#technical-stack">Technical stack</a> · <a href="https://github.com/Vaishnavi-Yadav07?tab=repositories">Repositories</a></p>
 
-## Building intelligent systems with real-world purpose
-
-B.Tech CSE (Data Science) at UPES · AI/ML project internship through IBM · Web development internship at Aspire Hub.
-
-I work at the intersection of machine learning, computer vision, analytics and software engineering. I enjoy turning data into practical systems, understanding how models work, and making engineering decisions visible through clear documentation.
+I study Computer Science with a Data Science specialization at UPES. My projects focus on three retrieval problems: finding the passage behind an answer, the moment in a video that needs review, and the catalog item that looks most like a query image.
 
 ## Selected work
 
-<table>
-<tr><td width="26%" valign="top"><h3>01 · ResearchLens AI</h3><p><code>NLP</code> <code>RAG</code> <code>Knowledge graphs</code></p></td><td valign="top"><strong>Local-first scientific literature intelligence · Academic team project</strong><p>Source-linked PDF understanding, semantic retrieval with Sentence-BERT and FAISS, evidence-grounded local Ollama answers, interactive knowledge graphs, and candidate claim and research-gap review.</p><p><a href="https://github.com/Vaishnavi-Yadav07/ResearchLensAI"><strong>Explore research workspace →</strong></a></p></td></tr>
-<tr><td valign="top"><h3>02 · IntelliShop</h3><p><code>Computer vision</code> <code>API</code></p></td><td valign="top"><strong>Visual product search system · IBM internship case study</strong><p>Image-to-image retrieval for a 6,000-image fashion catalog using pretrained ResNet50 and cosine similarity. The system generates 2,048-dimensional embeddings and retrieves the top eight products.</p><p><a href="https://github.com/Vaishnavi-Yadav07/IntelliShop-Visual-Product-Search"><strong>Explore technical case study →</strong></a></p></td></tr>
-<tr><td valign="top"><h3>03 · Sentinel X</h3><p><code>Computer vision</code> <code>Python</code></p></td><td valign="top"><strong>Academic team video analysis project</strong><p>A computer vision prototype for prerecorded video analysis, with a Streamlit dashboard, system architecture diagrams and an evaluation workflow.</p><p><a href="https://github.com/Vaishnavi-Yadav07/SENTINEL-X"><strong>Explore team project →</strong></a></p></td></tr>
-</table>
+<table><tr>
+<td width="33%" valign="top"><a href="https://github.com/Vaishnavi-Yadav07/ResearchLensAI"><img src="./blue-research.svg" alt="ResearchLens AI" width="100%"></a><p>Search a collection of papers by meaning and trace a local model’s answers back to PDF pages. Built as a CL-NLP team project.</p><a href="https://github.com/Vaishnavi-Yadav07/ResearchLensAI">Explore ResearchLens AI →</a></td>
+<td width="33%" valign="top"><a href="https://github.com/Vaishnavi-Yadav07/SENTINEL-X"><img src="./blue-sentinel.svg" alt="Sentinel X" width="100%"></a><p>Review candidate events in prerecorded footage using timestamps and annotated frames. Built as a computer vision team project.</p><a href="https://github.com/Vaishnavi-Yadav07/SENTINEL-X">Explore Sentinel X →</a></td>
+<td width="33%" valign="top"><a href="https://github.com/Vaishnavi-Yadav07/IntelliShop-Visual-Product-Search"><img src="./blue-visual.svg" alt="Visual Product Search System" width="100%"></a><p>Find the eight closest fashion items in a 6,000-image catalog. My IBM project internship work focused on embeddings and similarity matching.</p><a href="https://github.com/Vaishnavi-Yadav07/IntelliShop-Visual-Product-Search">Explore visual search →</a></td>
+</tr></table>
 
-<details><summary><strong>Explore more projects</strong></summary>
+## Inside the build
 
-| Project | Focus |
-| --- | --- |
-| [ArthSaarthi AI](https://github.com/Vaishnavi-Yadav07/ArthSaarthi-AI-Intelligent-Financial-Planning-Advisory-Platform) | Financial planning, portfolio analysis and LLM-assisted insights |
-| [NLP & LSTM](https://github.com/Vaishnavi-Yadav07/CL-NLP_LSTM) | Deep learning coursework and sequence modeling |
-| [Tata EV Data Visualization](https://github.com/Vaishnavi-Yadav07/Data-visualisation-and-interpretation) | Power BI analysis of EV sales and battery lifecycle |
-| [Data Structures & Algorithms](https://github.com/Vaishnavi-Yadav07/DSA) | Java solutions indexed by problem-solving patterns |
+<img src="./blue-paper-flow.svg" width="100%" alt="ResearchLens AI: PDF pages are embedded with Sentence-BERT, retrieved through FAISS and passed to a local Qwen model with evidence IDs." />
 
+**Why keep the page number?** A reader can open the cited passage and check whether it supports the answer. The knowledge graph gives a separate view of how concepts appear across the paper collection.
+
+<details><summary><strong>Inside Sentinel X</strong></summary>
+
+A detector locates objects in sampled frames. The tracker links observations over time, and event rules flag candidates for human review. Each alert carries a timestamp so the reviewer can return to the relevant footage.
+
+[See the video analysis diagram and evaluation notes →](https://github.com/Vaishnavi-Yadav07/SENTINEL-X#system-architecture)
 </details>
 
-## Inside the build: Visual search
+<details><summary><strong>Inside Visual Product Search System</strong></summary>
 
-The IntelliShop case study illustrates a full retrieval pipeline, from offline image indexing to an interactive search experience.
+Catalog images are encoded in advance as 2,048-dimensional ResNet50 vectors. At search time the query image goes through the same preprocessing and encoder. Cosine similarity ranks catalog vectors, and the FastAPI service sends the top eight matches to the React interface.
 
-```mermaid
-flowchart LR
- A[Catalog images] --> B[Image preprocessing]
- B --> C[ResNet50 embeddings]
- C --> D[Vector index]
- Q[Query image] --> E[Feature extraction]
- E --> F[Cosine similarity]
- D --> F
- F --> G[Top 8 results]
- G --> H[Search interface]
-```
+[Read the visual search case study →](https://github.com/Vaishnavi-Yadav07/IntelliShop-Visual-Product-Search)
+</details>
 
-## Technical toolkit
+## Technical stack
 
-| Area | Tools & concepts |
+| Area | Tools and techniques |
 | --- | --- |
-| Programming | Java · Python · SQL |
-| Machine learning | scikit-learn · Feature engineering · Classification · Regression · Model evaluation |
-| Deep learning & vision | ResNet50 · CNNs · Image embeddings · Similarity search · LSTM · Sentence-BERT · FAISS |
-| Generative AI | Llama 3 · Ollama · Qwen · RAG · Prompt engineering |
-| Data & analytics | Pandas · NumPy · Matplotlib · Seaborn · Power BI · Tableau |
-| Application development | FastAPI · REST APIs · React · TypeScript |
-| Databases & tools | SQLite · SQLAlchemy · MySQL · Git · GitHub |
+| Retrieval and language models | Sentence-BERT · FAISS · Ollama · Qwen · RAG · semantic search |
+| Computer vision | ResNet50 · YOLOv8 · OpenCV · image embeddings · tracking |
+| Machine learning and analytics | scikit-learn · NumPy · Pandas · Power BI · Tableau |
+| Applications and data | FastAPI · Streamlit · React · TypeScript · SQLite · SQLAlchemy |
+| Programming | Python · Java · SQL · Git |
 
-## Experience & beyond the keyboard
+## Experience
 
-- **IBM project internship:** AI/ML engineering in a collaborative visual product search project.
-- **Aspire Hub:** Web development internship focused on debugging and documentation.
-- **Deloitte Data Analytics virtual experience:** Data cleaning, visualization and communicating insights.
-- **Smart India Hackathon:** Shortlisted in the internal round with Team Algorangers.
-- National-level Taekwondo silver medalist · Trained in Bharatanatyam.
+**IBM project internship** · AI/ML engineering on a visual product search team.  
+**Aspire Hub** · Web development internship focused on debugging and documentation.  
+**Deloitte Data Analytics virtual experience** · Data cleaning, visualization and communicating findings.
 
-<p align="center"><strong>Build thoughtfully. Learn deeply. Document clearly.</strong></p>
+<details><summary><strong>More projects and interests</strong></summary>
+
+- [ArthSaarthi AI](https://github.com/Vaishnavi-Yadav07/ArthSaarthi-AI-Intelligent-Financial-Planning-Advisory-Platform) — financial scenario analysis and local language-model explanations.
+- [Tata EV data visualization](https://github.com/Vaishnavi-Yadav07/Data-visualisation-and-interpretation) — Power BI analysis of vehicle sales and battery lifecycle.
+- [NLP coursework](https://github.com/Vaishnavi-Yadav07/CL-NLP_LSTM) · [Data structures and algorithms in Java](https://github.com/Vaishnavi-Yadav07/DSA).
+- Shortlisted in the Smart India Hackathon internal round with Team Algorangers. Outside computing, I train in Bharatanatyam and earned a national-level Taekwondo silver medal.
+
+</details>
